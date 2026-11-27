@@ -1,0 +1,6 @@
+Based on this information need description, generate 10 different search queries that a user might type to find 
+relevant information.
+Make the queries diverse in style, specificity, and approach while all being relevant to the information need.
+Information need description: {description}
+Generate exactly 10 queries, one per line, without numbering or bullet points. Each query should be a natural 
+search query that someone might type into a search engine.
